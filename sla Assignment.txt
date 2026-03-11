@@ -1,0 +1,36 @@
+1.Learn what HTML is, its history, and why it is used.
+
+What is HTML?
+HTML stands for Hyper Text Markup language.
+It is standard language used to create web page and
+    web application on the internet.
+HTML is not a programming language,it is a markup language structure content on the web.
+HTML tags used to like(<h1>,<p>,<body>,etc...),
+   That define to element such as heading,paragraph,break,ect...
+History of HTML?
+HTML was created by Tim barners lee,in 1991.
+In 1991 is the frist version of the HTML in to use 
+    the basic tags and document or links.
+HTML 2.0 was the first standardlized version of HTML in 1997.
+HTML5 was the latest version of HTML in 2014.
+Why HTML is used?
+Work with css and javascript to make modern,interactive website.
+It structure content on a web page,
+    heading,paragraph,links.
+2.Understand <!DOCTYPE>, <html>, <head>, <body>. Create a simple HTML page.
+
+<!DOCTYPE>
+<!DOCTYPE html> tells the browser that the document in modern HTML5.
+<html>
+The <html> tag is the root element of the webpage.
+<head>
+The <head> section contains information about the webpage, not the visible content.
+<body>
+The <body> section contains all the visible content of the webpage.
+
+4.Learn about container elements like <div>, <section>. Practice grouping content.
+
+<div>
+The <div> element is a general-purpose container used to group content.
+<section>
+The <section> element represents a thematic group of content.
